@@ -301,7 +301,7 @@ function buildYears(){
  var o=openOv('years'),p=P(),pr=PROF[act];
  var sel=p.year===1||p.year===4?p.year:pr.grade;
  var w=el('div','hm-wrap');
- var h=el('div','hm-head');var b=el('button','hm-back','→ رجوع');b.onclick=goUp;h.appendChild(b);
+ var h=el('div','hm-head');var b=el('button','hm-back','→ رجوع');b.onclick=function(){closeAll()};h.appendChild(b);
  h.appendChild(el('span','hm-chip',pr.emoji+' '+pr.name+': ⭐ '+p.stars+' 🌟 '+p.gold));w.appendChild(h);
  w.appendChild(el('div','hm-title','للمراجعة: اختار الصف'));
  w.appendChild(el('p','hm-note','دي شاشة ولي الأمر. الطفل بيدخل على صفه لوحده أول ما يختار اسمه، والاختيار من هنا للمراجعة بس.'));
@@ -697,6 +697,8 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .sec-h{margin:16px 6px 8px;font-weight:900;color:#2C3E50;font-size:1rem;text-align:right}
 .ar1-card .badge{display:inline-block;background:rgba(255,255,255,.3);border:2px solid rgba(255,255,255,.65);border-radius:16px;padding:1px 10px;font-size:.72rem;font-weight:900;color:#fff;margin-top:5px}
 .ar1-bigbtn{display:block;width:100%;border:0;border-radius:26px;padding:15px;font-size:1.05rem;font-weight:900;cursor:pointer;color:#fff;background:linear-gradient(135deg,#27AE60,#48CAE4);font-family:inherit;margin:10px 0;box-shadow:0 6px 18px rgba(39,174,96,.25)}
+
+#back-grades{display:none!important}
 </style>
 <style id="gx-css">.gx-hero{border-radius:20px;padding:18px;color:#fff;display:flex;align-items:center;gap:14px;margin-bottom:14px;box-shadow:0 6px 18px rgba(0,0,0,.15)}
 .gx-hero .e{font-size:2.6rem}.gx-hero b{display:block;font-size:1.25rem}.gx-hero small{font-weight:700;opacity:.95;line-height:1.5;display:block;margin-top:4px}
